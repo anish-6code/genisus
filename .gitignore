@@ -1,0 +1,21 @@
+node_modules/
+.next/
+out/
+build/
+dist/
+
+# Secrets - never commit
+.env
+.env.local
+.env*.local
+
+# Logs and caches
+*.log
+npm-debug.log*
+.vitest/
+coverage/
+*.tsbuildinfo
+
+# OS
+.DS_Store
+Thumbs.db
